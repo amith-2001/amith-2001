@@ -1,32 +1,31 @@
-<a href="https://portfolio-red-two-22.vercel.app"><img src="assets/hero.svg" width="100%" alt="Amith Ramaswamy, AI engineer in San Francisco. I build speech and LLM systems that run in production, and the evals that show when a change made them worse."></a>
+<a href="https://portfolio-red-two-22.vercel.app"><img src="assets/hero.svg" width="100%" alt="Amith Ramaswamy, open-source developer in San Francisco. I build AI across domains: agents, speech, security, physical AI, vision, and civic and climate tech."></a>
 
-I lead a team of three AI engineers at Saince. We've shipped four production systems: an LLM platform that routes each task to the right model, a tool-calling agent, a speech pipeline that fuses two ASR systems, and the LLM-as-judge framework every release has to pass.
+I'm an open-source developer, and I build AI wherever it gets interesting. One week that's a voice agent running entirely on my own GPU. The next it's a robot arm, a team of agents that never gets to see a password, or a dashboard that helps a city council hear its quieter neighborhoods. It all ends up here.
 
-The evals are the part I care about most. Shipping a model is the easy bit. Knowing whether the next change broke it is the hard part, and I've built that layer for both text and audio.
+### Where I build
 
-<img src="assets/numbers.svg" width="100%" alt="Results at Saince: output faithfulness up from 50% to 90%, entity F1 on speech transcripts up from 20% to 94%, word error rate down from 49.7% to 36.8%. Also 300 documents a day through the LLM platform and 80% less time on manual documentation.">
+<img src="assets/domains.svg" width="100%" alt="Six domains: agents and LLMs, speech and audio, security and safety, physical AI, vision and imaging, civic and climate.">
 
-### Built in the open
+- **Agents and LLMs:** [Gift Quest](https://github.com/amith-2001/agenthon) · [Heard SF](https://github.com/amith-2001/heard-sf) · [InternEasy](https://github.com/amith-2001/intern_easy) · [LDKIC](https://github.com/amith-2001/LDKIC) · [SLM training pipeline](https://github.com/amith-2001/automated_slm_training_pipeline)
+- **Speech and audio:** [EchoQuant](https://github.com/amith-2001/EchoQuant) · [Temporal LTU](https://github.com/amith-2001/Research-Temporal_LTU) · [AudioPlayground](https://github.com/amith-2001/project_audio) · [Avocado & Host](https://github.com/amith-2001/avocado_and_host)
+- **Security and safety:** [Gift Quest](https://github.com/amith-2001/agenthon) · [Cyber-Cop](https://github.com/amith-2001/Cyber-Cop) · [Cens-it](https://github.com/amith-2001/Cens-it)
+- **Physical AI:** [Robot Arm](https://github.com/amith-2001/robot_arm) · [DeMonS](https://github.com/amith-2001/DeMonS)
+- **Vision and imaging:** [Brain Tumour 3D](https://github.com/amith-2001/Computer_aided_tool_for_detection_and_3D_visualisation_of_BrainTumour) · [Cyber-Cop](https://github.com/amith-2001/Cyber-Cop) · [CPU vs GPU](https://github.com/amith-2001/CPU_vs_GPU)
+- **Civic and climate:** [Heard SF](https://github.com/amith-2001/heard-sf) · [DeMonS](https://github.com/amith-2001/DeMonS) · [EcoQuest](https://github.com/amith-2001/Eco_Quest) · [Massachusetts population](https://github.com/amith-2001/Population_Visualization_Massachusetts) · [Co-author network](https://github.com/amith-2001/Network_Visualization_of_Co-Authors) · [Logan Airport arrivals](https://github.com/amith-2001/Comprehensive-Analysis-of-Passenger-Arrivals-at-Boston-Logan-Airport)
+
+### Featured
 
 <p>
 <a href="https://github.com/amith-2001/heard-sf"><img src="assets/card-heard-sf.svg" width="49%" alt="Heard SF: a civic listening dashboard for San Francisco. Resident voices in any language, one AI agent per community, and a council decision simulator."></a>
-<a href="https://github.com/amith-2001/EchoQuant"><img src="assets/card-echoquant.svg" width="49%" alt="EchoQuant: a fully local speech-to-speech agent (faster-whisper, llama.cpp, XTTS) over WebSockets, with latency measured at every stage."></a>
+<a href="https://github.com/amith-2001/EchoQuant"><img src="assets/card-echoquant.svg" width="49%" alt="EchoQuant: a fully local speech-to-speech agent (faster-whisper, llama.cpp, XTTS) over WebSockets, timed at every stage."></a>
 </p>
 <p>
+<a href="https://github.com/amith-2001/agenthon"><img src="assets/card-gift-quest.svg" width="49%" alt="Gift Quest: a family treasure hunt that six agents turn into sealed gifts, with every secret held in 1Password and never shown to the model."></a>
+<a href="https://github.com/amith-2001/robot_arm"><img src="assets/card-robot-arm.svg" width="49%" alt="Robot Arm: a ROS 2 arm on Dynamixel servos, driven over a peer-to-peer link with latency tests."></a>
+</p>
+<p>
+<a href="https://github.com/amith-2001/Computer_aided_tool_for_detection_and_3D_visualisation_of_BrainTumour"><img src="assets/card-brain-3d.svg" width="49%" alt="Brain Tumour 3D: a U-Net segments tumours in MRI slices, then Unity renders them as a 3D model."></a>
 <a href="https://github.com/amith-2001/Research-Temporal_LTU"><img src="assets/card-temporal-ltu.svg" width="49%" alt="Temporal LTU, my M.S. thesis: LoRA fine-tuning of an audio-language model to separate overlapping ship and marine-mammal sounds."></a>
-<a href="https://github.com/amith-2001/project_audio"><img src="assets/card-audioplayground.svg" width="49%" alt="AudioPlayground: upload a clip and watch its Fourier transform, mel spectrogram and MFCCs take shape."></a>
 </p>
-<p>
-<a href="https://github.com/amith-2001/avocado_and_host"><img src="assets/card-avocado.svg" width="49%" alt="Avocado and Host: turns trending Reddit and Twitter topics into multi-host podcasts with LLM-written scripts and synthesized voices."></a>
-<a href="https://github.com/amith-2001/agenthon"><img src="assets/card-gift-quest.svg" width="49%" alt="Gift Quest, a hackathon build: a family treasure hunt that six agents turn into sealed gifts, with every secret held in 1Password and never shown to the model."></a>
-</p>
-
-### How I work
-
-- **Evals before features.** Rubrics, faithfulness checks and regression tracking go in first, so every change comes with a number.
-- **Agents with the important rules in code.** Multi-step tool calling, retrieval and self-correction, with approvals, money and secrets enforced outside the model.
-- **Speech end to end.** ASR fusion, WER and entity-F1 harnesses, audio-language models and local speech-to-speech loops.
-
-Before Saince I did an M.S. in Data Science at UMass Dartmouth. My thesis taught an audio-language model to tell overlapping ship and whale sounds apart.
 
 [Portfolio](https://portfolio-red-two-22.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amith-ramaswamy/)
